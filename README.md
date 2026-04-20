@@ -1,4 +1,4 @@
-BRANCH2 CHANGE 3# Domain-Driven Hexagon
+MERGED CHANGE: BRANCH1 + BRANCH2
 
 **Check out my other repositories**:
 
